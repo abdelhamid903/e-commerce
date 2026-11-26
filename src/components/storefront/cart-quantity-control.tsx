@@ -1,6 +1,6 @@
 "use client";
 
-import { useContext, useEffect, useState } from "react";
+import { useContext, useState } from "react";
 import { LoaderCircle, Minus, Plus } from "lucide-react";
 import { useRouter } from "next/navigation";
 import toast from "react-hot-toast";
@@ -23,10 +23,6 @@ export function CartQuantityControl({
   const { refreshCartCount } = useContext(CartContext);
   const [count, setCount] = useState(initialCount);
   const [isUpdating, setIsUpdating] = useState(false);
-
-  useEffect(() => {
-    setCount(initialCount);
-  }, [initialCount]);
 
   async function updateCount(nextCount: number) {
     if (isUpdating || nextCount < 1 || (typeof stock === "number" && nextCount > stock)) return;

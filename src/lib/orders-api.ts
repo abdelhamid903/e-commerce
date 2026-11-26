@@ -206,7 +206,12 @@ export async function PaymentOrder(
 
   const { baseUrl, token } = await getOrderApiContext();
   const address = cleanShippingAddress(shippingAddress);
-  const appUrl = new URL(process.env.NEXTAUTH_URL ?? "http://localhost:3000");
+  const appBaseUrl = process.env.NEXTAUTH_URL
+    ?? (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : undefined)
+    ?? (process.env.NODE_ENV === "production" ? undefined : "http://localhost:3000");
+  if (!appBaseUrl) throw new Error("NEXTAUTH_URL is required to start payment in production.");
+
+  const appUrl = new URL(appBaseUrl);
   const returnUrl = new URL(`/${locale}`, appUrl).toString().replace(/\/$/, "");
   const query = new URLSearchParams({ url: returnUrl });
   const response = await fetch(

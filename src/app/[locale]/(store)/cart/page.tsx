@@ -142,6 +142,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
                       <span>{isArabic ? "الكمية" : "Quantity"}</span>
                       {cartProductId ? (
                         <CartQuantityControl
+                          key={`${cartProductId}-${item.count ?? 0}`}
                           productId={cartProductId}
                           initialCount={count}
                           stock={product?.quantity}

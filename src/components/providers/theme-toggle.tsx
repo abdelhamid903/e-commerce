@@ -9,6 +9,8 @@ export function ThemeToggle() {
 
   useEffect(() => {
     const stored = window.localStorage.getItem("theme") === "dark";
+    // This restores a browser preference after hydration.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setDark(stored);
     document.documentElement.classList.toggle("dark", stored);
   }, []);

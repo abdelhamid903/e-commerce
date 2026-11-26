@@ -37,6 +37,8 @@ export default function CartContextProvider({ children }: { children: ReactNode 
 
   useEffect(() => {
     if (status === "authenticated") {
+      // The async action synchronizes the badge with the user's cart.
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       void refreshCartCount();
     } else if (status === "unauthenticated") {
       setNumCartItems(0);
