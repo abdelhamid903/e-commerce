@@ -1,0 +1,278 @@
+{
+  "navigation": {
+    "home": "Home",
+    "shop": "Shop",
+    "categories": "Categories",
+    "brands": "Brands",
+    "support": "Support|24/7 Help",
+    "search": "Search for products, brands and more...",
+    "account": "Account",
+    "cart": "Cart",
+    "wishlist": "Wishlist",
+    "announcement": "Free Shipping on Orders 500 EGP",
+    "arrivals": "New Arrivals Daily",
+    "phone": "+1 (800) 123-4567",
+    "email": "support@freshcart.com",
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "switchLanguage": "العربية"
+  },
+  "categoriesPage": {
+    "title": "All Categories",
+    "description": "Explore our product categories",
+    "detailsDescription": "Browse products from this category",
+    "home": "Home",
+    "empty": "No categories are available right now. Please try again later.",
+    "categoryNames": {
+      "music": "Music",
+      "men's-fashion": "Men's Fashion",
+      "women's-fashion": "Women's Fashion",
+      "supermarket": "SuperMarket",
+      "baby-and-toys": "Baby & Toys",
+      "home": "Home",
+      "books": "Books",
+      "beauty-and-health": "Beauty & Health",
+      "mobiles": "Mobiles",
+      "electronics": "Electronics"
+    }
+  },
+  "brandsPage": {
+    "title": "Top Brands",
+    "description": "Shop from your favorite brands",
+    "detailsDescription": "Explore products from this brand",
+    "viewProducts": "View Products",
+    "home": "Home",
+    "empty": "No brands are available right now. Please try again later."
+  },
+  "shopPage": {
+    "title": "All Products",
+    "description": "Explore our complete product collection",
+    "showingProducts": "Showing {count} products",
+    "empty": "No products are available right now. Please try again later."
+  },
+  "productPage": {
+    "inStock": "In stock",
+    "outOfStock": "Out of stock",
+    "category": "Category",
+    "brand": "Brand",
+    "description": "Product description",
+    "sku": "Product ID",
+    "backToShop": "Continue shopping",
+    "noDescription": "No description is available for this product yet.",
+    "quantity": "Quantity",
+    "available": "available",
+    "totalPrice": "Total Price",
+    "addToCart": "Add to Cart",
+    "buyNow": "Buy Now",
+    "wishlist": "Add to Wishlist",
+    "share": "Share product",
+    "item": "item",
+    "similar": "You May Also Like",
+    "benefits": [
+      { "title": "Free Delivery", "description": "Orders over 500 EGP" },
+      { "title": "30 Days Return", "description": "Money back guarantee" },
+      { "title": "Secure Payment", "description": "100% protected" }
+    ],
+    "tabs": {
+      "detailsTab": "Product Details",
+      "reviewsTab": "Reviews ({count})",
+      "shippingTab": "Shipping & Returns",
+      "aboutProduct": "About this Product",
+      "productInformation": "Product Information",
+      "keyFeatures": "Key Features",
+      "category": "Category",
+      "subcategory": "Subcategory",
+      "brand": "Brand",
+      "itemsSold": "Items Sold",
+      "authentic": "100% Authentic Guarantee",
+      "quality": "Premium Quality Product",
+      "securePackaging": "Fast & Secure Packaging",
+      "tested": "Quality Tested",
+      "shippingCopy": "Delivery options and estimated delivery times are shown during checkout. Eligible products can be returned within 30 days of delivery.",
+      "rating": "Rating",
+      "noReviews": "Customer reviews for this product will appear here."
+    }
+  },
+  "home": {
+    "slides": [
+      {
+        "title": "Fresh Products Delivered to your Door",
+        "subtitle": "Get 20% off your first order",
+        "primary": "Shop Now",
+        "secondary": "View Deals"
+      },
+      {
+        "title": "Premium Quality Guaranteed",
+        "subtitle": "Fresh from farm to your table",
+        "primary": "Shop Now",
+        "secondary": "Learn More"
+      },
+      {
+        "title": "Fast & Free Delivery",
+        "subtitle": "Same day delivery available",
+        "primary": "Order Now",
+        "secondary": "Delivery Info"
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Free Shipping",
+        "description": "On orders over 500 EGP"
+      },
+      {
+        "title": "Secure Payment",
+        "description": "100% secure transactions"
+      },
+      {
+        "title": "Easy Returns",
+        "description": "14-day return policy"
+      },
+      {
+        "title": "24/7 Support",
+        "description": "Dedicated support team"
+      }
+    ],
+    "categoriesTitle": "Shop By Category",
+    "viewAll": "View All Categories",
+    "categories": [
+      "Music",
+      "Men's Fashion",
+      "Women's Fashion",
+      "SuperMarket",
+      "Baby & Toys",
+      "Home",
+      "Books",
+      "Beauty & Health",
+      "Mobiles",
+      "Electronics"
+    ],
+    "dealTitle": "🔥 Deal of the Day",
+    "dealName": "Fresh Organic Fruits",
+    "dealDescription": "Get up to 40% off on selected organic fruits",
+    "dealBadge": "40% OFF",
+    "dealCode": "Use code: ORGANIC40",
+    "newTitle": "✨ New Arrivals",
+    "newName": "Exotic Vegetables",
+    "newDescription": "Discover our latest collection of premium vegetables",
+    "newBadge": "25% OFF",
+    "newCode": "Use code: FRESH25",
+    "featured": "Featured Products",
+    "products": [
+      {
+        "price": "149 EGP",
+        "tone": "rose",
+        "rating": "4.1 (48)",
+        "name": "Woman Shawl",
+        "category": "Women's Fashion",
+        "image": "https://ecommerce.routemisr.com/Route-Academy-products/1680403397402-cover.jpeg"
+      }
+    ],
+    "eyebrow": "FRESHNESS DELIVERED",
+    "title": "Fresh Products Delivered to your Door",
+    "description": "Get 20% off your first order",
+    "shopNow": "Shop Now",
+    "browseCategories": "View Deals",
+    "featuredDescription": "Discover our handpicked selection of the best products for you.",
+    "newsletter": {
+      "note": "✨ Unsubscribe anytime. No spam, ever.",
+      "subscribers": "50,000+ subscribers",
+      "description": "Weekly recipes, seasonal offers & exclusive member perks.",
+      "button": "Subscribe",
+      "title": "Get the Freshest Updates Delivered Free",
+      "placeholder": "Enter your email address",
+      "eyebrow": "NEWSLETTER"
+    },
+    "app": {
+      "description": "Get app-exclusive deals & 15% off your first order.",
+      "rating": "★★★★★ 4.9 • 100K+ downloads",
+      "title": "Shop Faster on Our App",
+      "appStore": "DOWNLOAD ON App Store",
+      "playStore": "GET IT ON Google Play",
+      "eyebrow": "📱 MOBILE APP"
+    },
+    "arrivalAction": "Explore Now"
+  },
+  "auth": {
+    "signup": {
+      "eyebrow": "FreshCart",
+      "panelTitle": "Shop fresh, save time, and check out faster.",
+      "panelDescription": "Create a free account to keep your addresses, track every order, and get member-only deals on groceries, fashion, and everyday essentials — delivered to your door.",
+      "benefits": [
+        "Free shipping on orders over 500 EGP",
+        "Save your details for a faster checkout",
+        "Track orders and unlock exclusive offers"
+      ],
+      "title": "Create your account",
+      "subtitle": "Enter your details below. It only takes a minute.",
+      "name": "Full name",
+      "email": "Email address",
+      "password": "Password",
+      "confirmPassword": "Confirm password",
+      "phone": "Phone number",
+      "submit": "Create Account",
+      "haveAccount": "Already have an account?",
+      "signIn": "Sign in",
+      "success": "Account created successfully",
+      "home": "Back to store"
+    }
+  },
+  "footer": {
+    "legalLinks": [
+      "Privacy Policy",
+      "Terms of Service",
+      "Cookie Policy"
+    ],
+    "shopLinks": [
+      "All Products",
+      "Categories",
+      "Brands",
+      "Electronics",
+      "Men's Fashion",
+      "Women's Fashion"
+    ],
+    "copyright": "All rights reserved.",
+    "description": "FreshCart is your one-stop destination for quality products. From fashion to electronics, we bring you the best brands at competitive prices with a seamless shopping experience.",
+    "support": "Support",
+    "shop": "Shop",
+    "payments": "Visa   Mastercard   PayPal",
+    "supportLinks": [
+      "Contact Us",
+      "Help Center",
+      "Shipping Info",
+      "Returns & Refunds",
+      "Track Order"
+    ],
+    "tagline": "Fresh picks for every table.",
+    "phone": "+1 (800) 123-4567",
+    "accountLinks": [
+      "My Account",
+      "Order History",
+      "Wishlist",
+      "Shopping Cart",
+      "Sign In",
+      "Create Account"
+    ],
+    "address": "123 Commerce Street, New York, NY 10001",
+    "account": "Account",
+    "email": "support@freshcart.com",
+    "legal": "Legal",
+    "benefits": [
+      {
+        "title": "Free Shipping",
+        "description": "On orders over 500 EGP"
+      },
+      {
+        "title": "Easy Returns",
+        "description": "14-day return policy"
+      },
+      {
+        "title": "Secure Payment",
+        "description": "100% secure checkout"
+      },
+      {
+        "title": "24/7 Support",
+        "description": "Contact us anytime"
+      }
+    ]
+  }
+}
