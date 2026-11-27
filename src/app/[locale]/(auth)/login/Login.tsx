@@ -46,14 +46,35 @@ export default function Login({
   });
   const router = useRouter();
   async function handlelogin(data: z.infer<typeof loginSchema>) {
-    const response = await signIn("credentials", {...data, redirect: false ,callbackUrl: `/${locale}`})
+    const genericError = locale === "ar"
+      ? "تعذر تسجيل الدخول. حاول مرة أخرى."
+      : "Could not sign in. Please try again.";
+    let response;
+
+    try {
+      response = await signIn("credentials", {
+        ...data,
+        redirect: false,
+        callbackUrl: `/${locale}`,
+      });
+    } catch {
+      toast.error(genericError);
+      return;
+    }
+
     if (response?.ok) {
       toast.success('login successful');
       setTimeout(() => {
         router.push(`/${locale}`);
       }, 1000);
     } else {
-      toast.error(response?.error || 'login failed');
+      toast.error(
+        response?.error === "CredentialsSignin"
+          ? locale === "ar"
+            ? "تعذر تسجيل الدخول. راجع البيانات وحاول مرة أخرى."
+            : "Sign in failed. Check your details and try again."
+          : genericError,
+      );
     }
   }
 
@@ -100,7 +121,7 @@ export default function Login({
                   id={field.name}
                   className="h-11 px-3"
                   aria-invalid={fieldState.invalid}
-                  autoComplete="new-password"
+                  autoComplete="current-password"
                 />
                 {fieldState.invalid && (
                   <FieldError errors={[fieldState.error]} />

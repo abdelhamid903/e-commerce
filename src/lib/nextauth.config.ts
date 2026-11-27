@@ -22,13 +22,14 @@ export const nextAuthconfig: NextAuthOptions = {
             body: JSON.stringify({ email: data.email, password: data.password }),
           },
         );
-        const resdata = await res.json();
-        const id = resdata?.user?._id ?? resdata?.user?.id;
-        if (res.ok && resdata?.message === "success" && typeof id === "string" && typeof resdata.token === "string") {
+        const resdata = await res.json().catch(() => null);
+        const user = resdata?.user ?? {};
+        const id = user._id ?? user.id ?? user.email ?? data.email;
+        if (res.ok && resdata?.message === "success" && typeof resdata.token === "string") {
           return {
-            id,
-            name: resdata.user.name,
-            email: resdata.user.email,
+            id: String(id),
+            name: typeof user.name === "string" ? user.name : data.email,
+            email: typeof user.email === "string" ? user.email : data.email,
             tokenFromBackend: resdata.token,
           };
         }
