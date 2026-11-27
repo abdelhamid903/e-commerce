@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import {
   Field,
@@ -15,7 +14,6 @@ import * as z from "zod";
 import { zodResolver } from "@hookform/resolvers/zod";
 import toast, { Toaster } from "react-hot-toast";
 import { useRouter } from "next/navigation";
-import { loginapi } from "./login.api";
 import { signIn } from "next-auth/react";
 
 type SignupCopy = {
@@ -48,11 +46,11 @@ export default function Login({
   });
   const router = useRouter();
   async function handlelogin(data: z.infer<typeof loginSchema>) {
-    const response = await signIn("credentials", {...data, redirect: false ,callbackUrl: '/'})
+    const response = await signIn("credentials", {...data, redirect: false ,callbackUrl: `/${locale}`})
     if (response?.ok) {
       toast.success('login successful');
       setTimeout(() => {
-        router.push(`/`);
+        router.push(`/${locale}`);
       }, 1000);
     } else {
       toast.error(response?.error || 'login failed');

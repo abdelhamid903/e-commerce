@@ -1,8 +1,8 @@
 
 import Login from "./Login";
+import Link from "next/link";
 import { getDictionary, hasLocale } from "@/i18n/dictionaries";
 import { notFound } from "next/navigation";
-import { Link } from "lucide-react";
 export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   if (!hasLocale(locale)) notFound();

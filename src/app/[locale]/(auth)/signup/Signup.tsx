@@ -43,7 +43,7 @@ export default function Signup({ locale, copy }: { locale: string; copy: SignupC
       if (response.message === "success") {
         toast.success(copy.success)
         setTimeout(() => {
-          router.push(`/login`)
+          router.push(`/${locale}/login`)
         }, 1000)
       } else {
         toast.error(response.message)
